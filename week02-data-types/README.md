@@ -5,10 +5,10 @@ Hello World · Week 2 · Xinyu (Aria) Hang
 ## What it is
 
 Homework about data types:
-- `# Assignment 1 （4 everyday objects）.py`: four everyday objects (backpack, water bottle, laptop…) written as dictionaries.
+- `Assignment 1 everyday objects.py`: four everyday objects (backpack, water bottle, laptop…) written as dictionaries.
 - `assignment2.json`: one object written as JSON.
 - `assignment3.py`: a small quiz, "What's Your Chinese Food Personality?", using input, numbers and text.
-- `Thought Experiment 1 — Number: Balloon.md`: thought experiments that connect data types to real things (a number as a balloon, an array as people in line).
+- `Thought Experiment.md`: thought experiments that connect data types to real things (a number as a balloon, an array as people in line).
 
 ## How to run
 
@@ -23,6 +23,8 @@ The other files can be opened and read in VS Code.
 ## What I learned
 
 The basics: what data types are and how to use them in Python.
+
+(Two files have shorter names than in the original repository: `# Assignment 1 （4 everyday objects）.py` and `Thought Experiment 1 — Number: Balloon.md`. GitHub's upload page would not take their special characters. The contents are the same.)
 
 ## Credits
 
